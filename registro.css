@@ -1,0 +1,64 @@
+/* css/registro.css - Estilos exclusivos para Registro */
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; padding: 0; height: 100vh;
+    background-color: #0f172a; 
+    background-image: url('../img/fondo_interior3.jpg');
+    background-size: cover; background-position: center center;
+    background-repeat: no-repeat; background-attachment: fixed;
+}
+
+.login-wrapper { 
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+    background: rgba(15, 23, 42, 0.85);
+    backdrop-filter: blur(4px);
+}
+
+.login-box { 
+    background: #1e293b; 
+    border: 1px solid #334155; 
+    padding: 3rem 2.5rem; border-radius: 16px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6); 
+    width: 350px; text-align: center; color: white;
+    height: auto !important; min-height: 400px; /* Ajuste altura */
+}
+
+/* Logo Formal (CSS puro) */
+.logo-formal {
+    width: 70px; height: 70px;
+    background: #1e293b; color: #0ea5e9;
+    border: 2px solid #0ea5e9; border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    font-size: 35px; margin: 0 auto 20px auto;
+    box-shadow: 0 0 15px rgba(14, 165, 233, 0.3); transition: transform 0.3s;
+}
+.logo-formal:hover { transform: scale(1.1); background: #0ea5e9; color: white; }
+
+/* Inputs */
+.input-group input { 
+    width: 100%; box-sizing: border-box;
+    padding: 14px; margin: 10px 0; 
+    background: #0f172a; border: 1px solid #334155; 
+    border-radius: 6px; color: #e2e8f0; font-size: 16px; outline: none; transition: 0.3s;
+}
+.input-group input:focus { border-color: #0ea5e9; box-shadow: 0 0 8px rgba(14, 165, 233, 0.3); }
+
+/* Botón Registrarme */
+.btn-register-action {
+    width: 100%; padding: 14px; margin-top: 20px;
+    background: #0ea5e9; color: white; border: none;
+    border-radius: 6px; font-size: 16px; font-weight: bold;
+    cursor: pointer; transition: 0.3s; text-transform: uppercase; letter-spacing: 1px;
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.4);
+}
+.btn-register-action:hover { background: #0284c7; transform: translateY(-2px); }
+
+/* Mensajes */
+.error-msg { color: #f87171; background: rgba(239, 68, 68, 0.1); padding: 10px; border-radius: 5px; margin-top: 15px; font-size: 0.9em; border: 1px solid rgba(239, 68, 68, 0.3); }
+
+.success-msg { color: #4ade80; background-color: rgba(74, 222, 128, 0.1); border: 1px solid #4ade80; padding: 10px; border-radius: 5px; margin-top: 15px; font-size: 0.9em; }
+.success-msg a { color: white; font-weight: bold; text-decoration: underline; }
+
+.back-link { display: block; margin-top: 25px; color: #94a3b8; text-decoration: none; font-size: 0.9em; }
+.back-link:hover { color: #38bdf8; }

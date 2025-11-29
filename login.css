@@ -1,0 +1,65 @@
+/* css/login.css - Estilos exclusivos para el Login */
+
+body { 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0; padding: 0; height: 100vh;
+    background-color: #0f172a; 
+    /* Tus fondos originales */
+    background-image: url('../img/fondo_interior3.jpg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.login-wrapper { 
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+    background: rgba(15, 23, 42, 0.85); /* Capa oscura azulada */
+    backdrop-filter: blur(4px);
+}
+
+.login-box { 
+    background: #1e293b; /* Gris Azulado Oscuro */
+    border: 1px solid #334155; 
+    padding: 3rem 2.5rem; border-radius: 16px; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.6); 
+    width: 350px; text-align: center; color: white;
+}
+
+.login-logo { width: 80px; margin-bottom: 15px; filter: drop-shadow(0 0 5px rgba(14, 165, 233, 0.5)); }
+
+.login-box h2 { margin-bottom: 5px; color: white; }
+.login-subtitle { color: #94a3b8; margin-bottom: 25px; font-size: 0.9em; }
+
+/* Inputs */
+.login-box input { 
+    width: 100%; box-sizing: border-box;
+    padding: 14px; margin: 10px 0; 
+    background: #0f172a; 
+    border: 1px solid #334155; 
+    border-radius: 6px; color: #e2e8f0; font-size: 16px; outline: none; transition: 0.3s;
+}
+.login-box input:focus { border-color: #0ea5e9; box-shadow: 0 0 8px rgba(14, 165, 233, 0.3); }
+
+/* Botón Entrar */
+.login-btn { 
+    width: 100%; background: #0ea5e9; /* CIAN */
+    color: white; padding: 12px; border: none; 
+    border-radius: 6px; cursor: pointer; font-size: 16px; font-weight: bold; margin-top: 15px;
+    box-shadow: 0 4px 15px rgba(14, 165, 233, 0.3); transition: 0.3s;
+}
+.login-btn:hover { background: #0284c7; transform: translateY(-2px); }
+
+/* Errores */
+.error-msg { color: #f87171; background: rgba(239, 68, 68, 0.1); padding: 10px; border-radius: 5px; margin-top: 15px; font-size: 0.9em; border: 1px solid rgba(239, 68, 68, 0.3); }
+
+/* Sección Registro */
+.register-section { margin-top: 25px; padding-top: 20px; border-top: 1px solid #334155; }
+.register-section p { color: #64748b; font-size: 0.9em; }
+
+.register-btn {
+    display: inline-block; text-decoration: none;
+    color: #38bdf8; border: 1px solid #38bdf8;
+    padding: 8px 20px; border-radius: 20px; font-size: 0.9em; transition: 0.3s;
+}
+.register-btn:hover { background: rgba(56, 189, 248, 0.1); color: #7dd3fc; }
